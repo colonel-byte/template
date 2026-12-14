@@ -5,6 +5,10 @@
 - Only human beings are allowed to sign the Developer Certificate of Ownership (DCO / Signed-off-by).
 - Only human beings can ever be credited within commit messages.
 
+# Formatting
+
+- Code comments should be no longer than one line, unless they are required to cover complex unintuitive logic.
+
 # Working in this repository
 
 <!-- One paragraph: what this project is, who runs it, and what it is not. Link README.md for the full pitch, and the two or three docs that explain the model an agent has to hold to make a correct change. -->
